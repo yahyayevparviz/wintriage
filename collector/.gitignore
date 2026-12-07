@@ -1,0 +1,7 @@
+build/out/
+*.zip
+*.zip.sha256
+testResults.xml
+# never commit collected evidence
+*_CASE_*/
+Evidence/

@@ -1,0 +1,550 @@
+{
+ "version": 1,
+ "user_writable_path_patterns": [
+  "\\\\users\\\\[^\\\\]+\\\\appdata\\\\",
+  "\\\\users\\\\[^\\\\]+\\\\downloads\\\\",
+  "\\\\users\\\\[^\\\\]+\\\\desktop\\\\",
+  "\\\\users\\\\[^\\\\]+\\\\documents\\\\",
+  "\\\\users\\\\[^\\\\]+\\\\music\\\\",
+  "\\\\users\\\\[^\\\\]+\\\\pictures\\\\",
+  "\\\\users\\\\[^\\\\]+\\\\videos\\\\",
+  "\\\\users\\\\public\\\\",
+  "\\\\windows\\\\temp\\\\",
+  "\\\\windows\\\\tasks\\\\",
+  "\\\\windows\\\\tracing\\\\",
+  "\\\\perflogs\\\\",
+  "\\\\\\$recycle\\.bin\\\\",
+  "\\\\programdata\\\\(?!microsoft\\\\windows defender\\\\|microsoft\\\\windows defender advanced threat protection\\\\|package cache\\\\)",
+  "^\\\\\\\\[^?.]"
+ ],
+ "system_processes": {
+  "smss.exe": {
+   "path": "\\windows\\system32\\smss.exe",
+   "parents": [
+    "system",
+    "smss.exe"
+   ]
+  },
+  "csrss.exe": {
+   "path": "\\windows\\system32\\csrss.exe",
+   "parents": [
+    "smss.exe"
+   ]
+  },
+  "wininit.exe": {
+   "path": "\\windows\\system32\\wininit.exe",
+   "parents": [
+    "smss.exe"
+   ],
+   "single": true
+  },
+  "winlogon.exe": {
+   "path": "\\windows\\system32\\winlogon.exe",
+   "parents": [
+    "smss.exe"
+   ]
+  },
+  "services.exe": {
+   "path": "\\windows\\system32\\services.exe",
+   "parents": [
+    "wininit.exe"
+   ],
+   "single": true
+  },
+  "lsass.exe": {
+   "path": "\\windows\\system32\\lsass.exe",
+   "parents": [
+    "wininit.exe"
+   ],
+   "single": true
+  },
+  "lsaiso.exe": {
+   "path": "\\windows\\system32\\lsaiso.exe",
+   "parents": [
+    "wininit.exe"
+   ]
+  },
+  "svchost.exe": {
+   "path": "\\windows\\system32\\svchost.exe",
+   "parents": [
+    "services.exe"
+   ]
+  },
+  "spoolsv.exe": {
+   "path": "\\windows\\system32\\spoolsv.exe",
+   "parents": [
+    "services.exe"
+   ]
+  },
+  "taskhostw.exe": {
+   "path": "\\windows\\system32\\taskhostw.exe",
+   "parents": [
+    "svchost.exe"
+   ]
+  },
+  "runtimebroker.exe": {
+   "path": "\\windows\\system32\\runtimebroker.exe",
+   "parents": [
+    "svchost.exe"
+   ]
+  },
+  "explorer.exe": {
+   "path": "\\windows\\explorer.exe",
+   "parents": [
+    "userinit.exe",
+    "winlogon.exe",
+    "explorer.exe"
+   ]
+  },
+  "userinit.exe": {
+   "path": "\\windows\\system32\\userinit.exe",
+   "parents": [
+    "winlogon.exe"
+   ]
+  },
+  "dllhost.exe": {
+   "path": "\\windows\\system32\\dllhost.exe",
+   "alt_paths": [
+    "\\windows\\syswow64\\dllhost.exe"
+   ]
+  },
+  "conhost.exe": {
+   "path": "\\windows\\system32\\conhost.exe"
+  },
+  "dwm.exe": {
+   "path": "\\windows\\system32\\dwm.exe",
+   "parents": [
+    "winlogon.exe"
+   ]
+  }
+ },
+ "typosquat_exceptions": [
+  "taskhost.exe",
+  "taskhostex.exe",
+  "svchost.exe",
+  "csrss.exe",
+  "lsass.exe",
+  "lsaiso.exe",
+  "services.exe",
+  "wininit.exe",
+  "winlogon.exe",
+  "explorer.exe",
+  "smss.exe",
+  "spoolsv.exe",
+  "conhost.exe",
+  "dllhost.exe",
+  "dwm.exe",
+  "userinit.exe",
+  "taskhostw.exe",
+  "runtimebroker.exe",
+  "searchhost.exe",
+  "sihost.exe"
+ ],
+ "office_apps": [
+  "winword.exe",
+  "excel.exe",
+  "powerpnt.exe",
+  "outlook.exe",
+  "onenote.exe",
+  "msaccess.exe",
+  "mspub.exe",
+  "visio.exe",
+  "eqnedt32.exe",
+  "acrord32.exe",
+  "acrobat.exe"
+ ],
+ "web_servers": [
+  "w3wp.exe",
+  "httpd.exe",
+  "nginx.exe",
+  "tomcat.exe",
+  "tomcat9.exe",
+  "php-cgi.exe",
+  "umworkerprocess.exe",
+  "sqlservr.exe"
+ ],
+ "shells_and_lolbins": [
+  "cmd.exe",
+  "powershell.exe",
+  "pwsh.exe",
+  "wscript.exe",
+  "cscript.exe",
+  "mshta.exe",
+  "rundll32.exe",
+  "regsvr32.exe",
+  "certutil.exe",
+  "bitsadmin.exe",
+  "msbuild.exe",
+  "installutil.exe",
+  "regasm.exe",
+  "regsvcs.exe",
+  "cmstp.exe",
+  "wmic.exe",
+  "forfiles.exe",
+  "hh.exe",
+  "msiexec.exe",
+  "schtasks.exe",
+  "curl.exe",
+  "bash.exe",
+  "wsl.exe"
+ ],
+ "network_lolbins": [
+  "powershell.exe",
+  "pwsh.exe",
+  "rundll32.exe",
+  "regsvr32.exe",
+  "mshta.exe",
+  "certutil.exe",
+  "bitsadmin.exe",
+  "msbuild.exe",
+  "installutil.exe",
+  "wscript.exe",
+  "cscript.exe",
+  "cmd.exe",
+  "notepad.exe",
+  "msiexec.exe",
+  "regasm.exe",
+  "regsvcs.exe",
+  "dllhost.exe"
+ ],
+ "script_interpreters": [
+  "cmd.exe",
+  "powershell.exe",
+  "pwsh.exe",
+  "wscript.exe",
+  "cscript.exe",
+  "mshta.exe",
+  "rundll32.exe",
+  "regsvr32.exe",
+  "msbuild.exe",
+  "%comspec%"
+ ],
+ "attacker_tools": [
+  "mimikatz",
+  "procdump",
+  "psexec",
+  "paexec",
+  "rclone",
+  "adfind",
+  "sharphound",
+  "bloodhound",
+  "rubeus",
+  "lazagne",
+  "nanodump",
+  "plink",
+  "ngrok",
+  "chisel",
+  "ligolo",
+  "frpc",
+  "cobaltstrike",
+  "beacon",
+  "seatbelt",
+  "sharpup",
+  "kerbrute",
+  "crackmapexec",
+  "netexec",
+  "impacket",
+  "secretsdump",
+  "wmiexec",
+  "advanced_ip_scanner",
+  "advanced ip scanner",
+  "netscan",
+  "megasync",
+  "filezilla",
+  "winscp",
+  "pchunter",
+  "gmer",
+  "processhacker",
+  "systeminformer",
+  "defendercontrol",
+  "dcontrol"
+ ],
+ "remote_access_tools": [
+  "anydesk",
+  "teamviewer",
+  "screenconnect",
+  "connectwise control",
+  "atera",
+  "splashtop",
+  "rustdesk",
+  "ammyy",
+  "radmin",
+  "netsupport",
+  "client32",
+  "meshagent",
+  "meshcentral",
+  "tightvnc",
+  "ultravnc",
+  "realvnc",
+  "tvnserver",
+  "winvnc",
+  "logmein",
+  "gotoassist",
+  "gotomypc",
+  "dameware",
+  "simplehelp",
+  "remote utilities",
+  "rutserv",
+  "zoho assist",
+  "zohomeeting",
+  "chrome remote desktop",
+  "remotepc",
+  "supremo",
+  "action1",
+  "level.io",
+  "tactical rmm",
+  "kaseya",
+  "n-able",
+  "ninjarmm",
+  "pulseway",
+  "ngrok"
+ ],
+ "vulnerable_drivers": [
+  "rtcore64.sys",
+  "rtcore32.sys",
+  "dbutil_2_3.sys",
+  "gdrv.sys",
+  "asio.sys",
+  "asio64.sys",
+  "asrdrv103.sys",
+  "asrdrv104.sys",
+  "mhyprot2.sys",
+  "mhyprot.sys",
+  "kprocesshacker.sys",
+  "iqvw64e.sys",
+  "zamguard64.sys",
+  "zam64.sys",
+  "aswarpot.sys",
+  "procexp152.sys",
+  "ene.sys",
+  "winring0x64.sys",
+  "winring0.sys",
+  "atillk64.sys",
+  "capcom.sys",
+  "hw64.sys",
+  "speedfan.sys",
+  "physmem.sys",
+  "msio64.sys",
+  "glckio2.sys",
+  "amifldrv64.sys",
+  "nicm.sys",
+  "nscm.sys",
+  "truesight.sys",
+  "viragt64.sys",
+  "gmer64.sys"
+ ],
+ "suspicious_domains": [
+  "ngrok.io",
+  "ngrok-free.app",
+  "ngrok.app",
+  "trycloudflare.com",
+  "serveo.net",
+  "localhost.run",
+  "duckdns.org",
+  "no-ip.com",
+  "no-ip.org",
+  "ddns.net",
+  "hopto.org",
+  "zapto.org",
+  "sytes.net",
+  "servebeer.com",
+  "portmap.io",
+  "pastebin.com",
+  "paste.ee",
+  "hastebin.com",
+  "ghostbin.com",
+  "transfer.sh",
+  "temp.sh",
+  "file.io",
+  "anonfiles.com",
+  "gofile.io",
+  "mega.nz",
+  "mega.io",
+  "sendspace.com",
+  "mediafire.com",
+  "dropmefiles.com",
+  "catbox.moe",
+  "filebin.net",
+  "ufile.io",
+  "bashupload.com",
+  "oshi.at",
+  "webhook.site",
+  "requestbin.net",
+  "interact.sh",
+  "oast.fun",
+  "burpcollaborator.net",
+  "discord.com/api/webhooks",
+  "cdn.discordapp.com",
+  "api.telegram.org"
+ ],
+ "security_vendor_domains": [
+  "microsoft.com",
+  "windowsupdate.com",
+  "update.microsoft.com",
+  "defender.microsoft.com",
+  "smartscreen",
+  "wdcp.microsoft.com",
+  "virustotal.com",
+  "symantec.com",
+  "norton.com",
+  "mcafee.com",
+  "kaspersky.com",
+  "eset.com",
+  "sophos.com",
+  "crowdstrike.com",
+  "sentinelone.net",
+  "trendmicro.com",
+  "bitdefender.com",
+  "malwarebytes.com",
+  "avast.com",
+  "avg.com",
+  "f-secure.com",
+  "paloaltonetworks.com",
+  "cylance.com",
+  "carbonblack.com"
+ ],
+ "risky_download_extensions": [
+  ".exe",
+  ".dll",
+  ".scr",
+  ".com",
+  ".pif",
+  ".msi",
+  ".msix",
+  ".appx",
+  ".ps1",
+  ".psm1",
+  ".vbs",
+  ".vbe",
+  ".js",
+  ".jse",
+  ".wsf",
+  ".hta",
+  ".bat",
+  ".cmd",
+  ".lnk",
+  ".iso",
+  ".img",
+  ".vhd",
+  ".vhdx",
+  ".zip",
+  ".7z",
+  ".rar",
+  ".cab",
+  ".jar",
+  ".one",
+  ".xll",
+  ".docm",
+  ".xlsm",
+  ".pptm",
+  ".chm",
+  ".reg",
+  ".url",
+  ".svg"
+ ],
+ "suspicious_ports": [
+  4444,
+  4445,
+  5555,
+  6666,
+  6667,
+  6697,
+  1337,
+  31337,
+  8081,
+  9001,
+  9050,
+  9051,
+  50050,
+  2222,
+  8888,
+  1080,
+  3128
+ ],
+ "default_lsa_packages": [
+  "",
+  "msv1_0",
+  "kerberos",
+  "schannel",
+  "wdigest",
+  "tspkg",
+  "pku2u",
+  "cloudap",
+  "negoexts",
+  "livessp",
+  "scecli",
+  "rassfm",
+  "\"\"",
+  "msv1_0\\0",
+  "efslsaext"
+ ],
+ "default_winlogon": {
+  "shell": [
+   "explorer.exe"
+  ],
+  "userinit": [
+   "c:\\windows\\system32\\userinit.exe,",
+   "c:\\windows\\system32\\userinit.exe",
+   "userinit.exe"
+  ]
+ },
+ "default_boot_execute": [
+  "autocheck autochk *",
+  "autocheck autochk /q /v *",
+  ""
+ ],
+ "default_exefile_command": [
+  "\"%1\" %*"
+ ],
+ "default_admin_members": [
+  "administrator",
+  "domain admins",
+  "enterprise admins"
+ ],
+ "builtin_disabled_accounts": [
+  "guest",
+  "defaultaccount",
+  "wdagutilityaccount"
+ ],
+ "default_netsh_helpers": [
+  "ifmon.dll",
+  "rasmontr.dll",
+  "authfwcfg.dll",
+  "dhcpcmonitor.dll",
+  "dot3cfg.dll",
+  "fwcfg.dll",
+  "hnetmon.dll",
+  "netiohlp.dll",
+  "nettrace.dll",
+  "nshhttp.dll",
+  "nshipsec.dll",
+  "nshwfp.dll",
+  "p2pnetsh.dll",
+  "rpcnsh.dll",
+  "wcnnetsh.dll",
+  "whhelper.dll",
+  "wlancfg.dll",
+  "wshelper.dll",
+  "wwancfg.dll",
+  "peerdistsh.dll",
+  "napmontr.dll"
+ ],
+ "deleted_file_interest_extensions": [
+  ".exe",
+  ".dll",
+  ".ps1",
+  ".bat",
+  ".cmd",
+  ".vbs",
+  ".js",
+  ".hta",
+  ".zip",
+  ".7z",
+  ".rar",
+  ".iso",
+  ".lnk",
+  ".dmp",
+  ".kdbx",
+  ".evtx"
+ ]
+}

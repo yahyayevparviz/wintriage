@@ -1,0 +1,27 @@
+{
+ "version": 1,
+ "_comment": "Suppressions. rule: rule id (wildcards * allowed); match: case-insensitive regex tested against the finding's evidence text.",
+ "entries": [
+  {
+   "rule": "WMI-*",
+   "match": "SCM Event Log (Consumer|Filter)|BVTFilter|BVTConsumer",
+   "reason": "Windows built-in WMI subscriptions"
+  },
+  {
+   "rule": "WMI-002",
+   "match": "NTEventLogEventConsumer",
+   "reason": "Built-in event log consumer"
+  },
+  {
+   "rule": "EVT-011",
+   "match": "SCM Event Log|BVTConsumer",
+   "reason": "Built-in WMI consumers reported by 5861"
+  },
+  {
+   "rule": "SVC-005",
+   "match": "",
+   "reason": "placeholder: keep unquoted-path findings (remove this entry to suppress all)",
+   "disabled": true
+  }
+ ]
+}

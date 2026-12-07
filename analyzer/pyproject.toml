@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wintriage-analyzer"
+version = "0.1.0"
+description = "Offline analyzer for WinTriage evidence packages: detection rules, ATT&CK mapping, timeline and a self-contained HTML report."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Parviz Yahyayev" }]
+dependencies = []
+
+[project.optional-dependencies]
+evtx = ["python-evtx>=0.8"]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+wta = "wta.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+wta = ["data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 140
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "ISC"]
+# rule/demo data and HTML templates contain long literal lines on purpose
+ignore = ["E501", "E702"]
