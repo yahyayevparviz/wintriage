@@ -12,8 +12,6 @@
 | **Collector** | [`collector/`](collector) | PowerShell 5.1 (+ EXE) | Collects 60 forensic artifacts in order of volatility (live state, registry hives, event logs, `$MFT`/`$UsnJrnl`/`$LogFile`, persistence, user activity), handles locked files, and hashes every file for chain of custody. No installs on the target. |
 | **Analyzer** | [`analyzer/`](analyzer) | Python 3.11+ | Verifies evidence integrity, runs 100+ detection rules mapped to MITRE ATT&CK, builds a merged timeline, and writes one self-contained offline HTML report. |
 
-> ⚠️ **Authorized use only.** For incident responders and forensic examiners working on systems they are authorized to examine.
-> Every finding is a lead for an analyst, not a verdict.
 
 ## Quick start
 
